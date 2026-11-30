@@ -9,6 +9,10 @@
 468
 CGTN Documentary.es (open-epg.com)
 CLAROSPORTS.mx (open-epg.com)
+CNNenEspanol.bo
+CaracolInternacional.bo
+ComedyCentral.ve
+DHE.py
 DSPORTS + HD.ve (open-epg.com)
 DSPORTS 2 HD.ve (open-epg.com)
 DSPORTS HD.ve (open-epg.com)
@@ -17,6 +21,32 @@ ESPN 3.mx (open-epg.com)
 ESPN 4.mx (open-epg.com)
 ESPN PREMIUM HD.ar (open-epg.com)
 ESPN Premium HD.cl (open-epg.com)
+ESPN.ve
+ESPN2.ve
+ESPN3.ve
+ESPN4.ve
+Enlace.py
+EnlaceJuvenil.gt
+Eurochannel.pa
+FX.ve
+FoxSports.ve
+FoxSports2.ve
+FoxSports3.ve
+HBO2.gt
+HBOFamily.gt
+HBOMundi.gt
+HBOOeste.gt
+HBOPlusPanregional.gt
+HBOSignature.gt
+HBOXtreme.gt
 Kanal D Drama.cl (open-epg.com)
+LasEstrellas.ve
+Nickelodeon.ve
+Pasiones.bo
+RaiItalia.gt
+TLNovelas.ve
 TNT SPORTS PREMIUM.ar (open-epg.com)
+TNTNovelas.bo
+TUDNMexico.gt
+TigoSport.cr
 Win+Futbol.co (open-epg.com)
