@@ -10,6 +10,7 @@
 AmcSeries.ar (open-epg.com)
 CGTN Documentary.es (open-epg.com)
 CLAROSPORTS.mx (open-epg.com)
+ComedyCentral.ve
 DSPORTS + HD.ve (open-epg.com)
 DSPORTS 2 HD.ve (open-epg.com)
 DSPORTS HD.ve (open-epg.com)
@@ -18,6 +19,14 @@ ESPN 3.mx (open-epg.com)
 ESPN 4.mx (open-epg.com)
 ESPN PREMIUM HD.ar (open-epg.com)
 ESPN Premium HD.cl (open-epg.com)
+ESPN+.mx
+FX.ve
+FoxSports.ve
+FoxSports2.ve
+HBOPlusPanregional.gt
 Kanal D Drama.cl (open-epg.com)
+Multipremier.mx
 TNT SPORTS PREMIUM.ar (open-epg.com)
+TUDNMexico.mx
+TigoSport.cr
 Win+Futbol.co (open-epg.com)
