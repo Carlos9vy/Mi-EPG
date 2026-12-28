@@ -8,8 +8,6 @@
 435
 468
 AmcSeries.ar (open-epg.com)
-AztecaInternacional.us
-BabyFirst.us
 CGTN Documentary.es (open-epg.com)
 CLAROSPORTS.mx (open-epg.com)
 ComedyCentral.ve
@@ -22,7 +20,6 @@ ESPN 4.mx (open-epg.com)
 ESPN PREMIUM HD.ar (open-epg.com)
 ESPN Premium HD.cl (open-epg.com)
 ESPN+.mx
-FIFA+.us
 FX.ve
 FoxSports.ve
 FoxSports2.ve
@@ -31,20 +28,5 @@ Kanal D Drama.cl (open-epg.com)
 Multipremier.mx
 TNT SPORTS PREMIUM.ar (open-epg.com)
 TUDNMexico.mx
-Telemundo.us
 TigoSport.cr
-UNIVERSO.us
-UltraBanda.us
-UltraCine.us
-UltraClasico.us
-UltraDocumentary.us
-UltraFamilia.us
-UltraFiesta.us
-UltraFilm.us
-UltraKidz.us
-UltraLuna.us
-UltraMacho.us
-UltraMex.us
-UltraTainment.us
 Win+Futbol.co (open-epg.com)
-beINSportsXtraEspanol.us
